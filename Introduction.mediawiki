@@ -1,3 +1,0 @@
-Welcome to the GroundZero wiki!
-
-This Page is to keep track of different Util files and create diff workshop files
